@@ -35,5 +35,4 @@ public class ISP {
         public void work() { System.out.println("Working..."); }
         public void eat() { throw new UnsupportedOperationException(); }
     }
-
 }
