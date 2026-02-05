@@ -1,5 +1,9 @@
 package dk.ek.exercises.solid;
 
+import java.sql.Array;
+import java.util.ArrayList;
+import java.util.List;
+
 public class ISP {
     public static void main(String[] args) {
         Worker human = new Human();

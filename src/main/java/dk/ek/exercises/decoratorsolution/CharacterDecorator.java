@@ -1,6 +1,6 @@
 package dk.ek.exercises.decoratorsolution;
 
-public class CharacterDecorator implements IGameCharacter {
+public abstract class CharacterDecorator implements IGameCharacter {
     protected IGameCharacter decoratedCharacter;
 
     public CharacterDecorator(IGameCharacter decoratedCharacter) {

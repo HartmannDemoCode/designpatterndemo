@@ -6,6 +6,7 @@ public class GameDecoratorDemo {
         IGameCharacter aragorn = new BasicHero("Aragorn");
         aragorn = new StrongDecorator(aragorn);
         aragorn = new ArmoredDecorator(aragorn);
+        aragorn = new StrongDecorator(aragorn);
 
         IGameCharacter legolas = new BasicHero("Legolas");
         legolas = new ArmoredDecorator(legolas);
